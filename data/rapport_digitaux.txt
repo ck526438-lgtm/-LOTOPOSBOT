@@ -1,7 +1,7 @@
-LOTO 5/90 · 7084 tirages · grille de 4 numéros
+LOTO 5/90 · 7090 tirages · grille de 4 numéros
 
 REPÈRES THÉORIQUES
-  P(un numéro sort) = 1/18 · sorties attendues/numéro = 393.6 · écart actuel attendu = 17
+  P(un numéro sort) = 1/18 · sorties attendues/numéro = 393.9 · écart actuel attendu = 17
   P(4 bons sur 4) = 1 sur 511 038
   P(3 bons sur 4) = 1 sur 3 006
   P(2 bons sur 4) = 1 sur 72
@@ -16,53 +16,53 @@ LOTO BONHEUR : RETOUR MOYEN PAR PARI (cotes officielles LONACI)
   → le 2N perd le moins ; le 4N rend 1 FCFA pour 100 misés.
 
 PLUS SORTIS
-  88   516 fois  z = +6.35
-  19   495 fois  z = +5.26
-  33   467 fois  z = +3.81
-  66   461 fois  z = +3.50
-  77   458 fois  z = +3.34
-  22   454 fois  z = +3.14
-  89   447 fois  z = +2.77
-  90   445 fois  z = +2.67
-  79   444 fois  z = +2.62
-  25   440 fois  z = +2.41
+  88   517 fois  z = +6.38
+  19   495 fois  z = +5.24
+  33   467 fois  z = +3.79
+  66   461 fois  z = +3.48
+  77   458 fois  z = +3.32
+  22   454 fois  z = +3.12
+  89   448 fois  z = +2.81
+  90   445 fois  z = +2.65
+  79   444 fois  z = +2.60
+  25   440 fois  z = +2.39
 
 PLUS EN RETARD
-  40  écart  94  moyen 18.5  max 128
-  06  écart  84  moyen 17.6  max 137
-  68  écart  66  moyen 15.8  max 118
-  51  écart  38  moyen 16.1  max 159
-  74  écart  38  moyen 15.9  max 90
-  71  écart  34  moyen 17.6  max 104
-  80  écart  34  moyen 16.5  max 90
-  49  écart  33  moyen 15.3  max 99
-  08  écart  32  moyen 17.4  max 88
-  33  écart  32  moyen 14.1  max 107
+  40  écart 100  moyen 18.5  max 128
+  68  écart  72  moyen 15.8  max 118
+  51  écart  44  moyen 16.1  max 159
+  74  écart  44  moyen 15.9  max 90
+  71  écart  40  moyen 17.6  max 104
+  80  écart  40  moyen 16.5  max 90
+  49  écart  39  moyen 15.3  max 99
+  08  écart  38  moyen 17.4  max 88
+  33  écart  38  moyen 14.1  max 107
+  01  écart  36  moyen 15.6  max 138
 
-KHI-DEUX D'UNIFORMITÉ : χ² = 333.2 (ddl 89), p = 0.000
+KHI-DEUX D'UNIFORMITÉ : χ² = 332.8 (ddl 89), p = 0.000
   → écart inhabituel : vérifie d'abord les données
 
 CHASSEUR DE BIAIS (test binomial unilatéral, correction de Bonferroni)
-  88  516 sorties  p corrigé = 0.0000  → à confirmer sur les tirages suivants
+  88  517 sorties  p corrigé = 0.0000  → à confirmer sur les tirages suivants
   19  495 sorties  p corrigé = 0.0000  → à confirmer sur les tirages suivants
-  33  467 sorties  p corrigé = 0.0070  → à confirmer sur les tirages suivants
-  66  461 sorties  p corrigé = 0.0232  → à confirmer sur les tirages suivants
-  77  458 sorties  p corrigé = 0.0410  → à confirmer sur les tirages suivants
+  33  467 sorties  p corrigé = 0.0075  → à confirmer sur les tirages suivants
+  66  461 sorties  p corrigé = 0.0249  → à confirmer sur les tirages suivants
+  77  458 sorties  p corrigé = 0.0438  → à confirmer sur les tirages suivants
 
 PARITÉ (nb de pairs par tirage)
   0 pairs : observé   3.2%  théorique   2.8%
   1 pairs : observé  16.0%  théorique  15.3%
-  2 pairs : observé  32.0%  théorique  32.0%
-  3 pairs : observé  30.8%  théorique  32.0%
-  4 pairs : observé  15.0%  théorique  15.3%
+  2 pairs : observé  31.9%  théorique  32.0%
+  3 pairs : observé  30.9%  théorique  32.0%
+  4 pairs : observé  15.1%  théorique  15.3%
   5 pairs : observé   2.9%  théorique   2.8%
 
-GRILLE PONDÉRÉE (chaud 50%, retard 50%) : 05 - 55 - 77 - 90
+GRILLE PONDÉRÉE (chaud 50%, retard 50%) : 32 - 49 - 53 - 71
 
 BACKTEST WALK-FORWARD
-  300 grilles · bons/grille : modèle 0.210 · aléatoire 0.200 · théorique 0.222 · z = -0.47
-    0 bon(s) :  80.7%  attendu  79.2%
-    1 bon(s) :  17.7%  attendu  19.3%
+  300 grilles · bons/grille : modèle 0.207 · aléatoire 0.210 · théorique 0.222 · z = -0.60
+    0 bon(s) :  81.0%  attendu  79.2%
+    1 bon(s) :  17.3%  attendu  19.3%
     2 bon(s) :   1.7%  attendu   1.4%
     3 bon(s) :   0.0%  attendu   0.0%
     4 bon(s) :   0.0%  attendu   0.0%
