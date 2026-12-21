@@ -1,11 +1,11 @@
-physiques.txt;Tous les tirages physiques;9101
-digitaux.txt;Tous les tirages digitaux;7122
-tous.txt;Tous les tirages (mélangés);16223
-Afterwork.txt;Afterwork (physique);292
+physiques.txt;Tous les tirages physiques;9107
+digitaux.txt;Tous les tirages digitaux;7126
+tous.txt;Tous les tirages (mélangés);16233
+Afterwork.txt;Afterwork (physique);293
 Akwaba.txt;Akwaba (physique);324
-Awale.txt;Awale (physique);323
+Awale.txt;Awale (physique);324
 Baraka.txt;Baraka (physique);324
-Benediction.txt;Benediction (physique);323
+Benediction.txt;Benediction (physique);324
 Cash.txt;Cash (physique);324
 Day_Off.txt;Day Off (physique);75
 Diamant.txt;Diamant (physique);324
@@ -24,19 +24,19 @@ Monday_Special.txt;Monday Special (physique);250
 Monni.txt;Monni (physique);324
 National.txt;National (physique);280
 Premiere_Heure.txt;Premiere Heure (physique);324
-Prestige.txt;Prestige (physique);323
+Prestige.txt;Prestige (physique);324
 Privilege.txt;Privilege (physique);324
 Reveil.txt;Reveil (physique);324
 Sika.txt;Sika (physique);324
-Soleil.txt;Soleil (physique);48
+Soleil.txt;Soleil (physique);50
 Solution.txt;Solution (physique);324
 Soutra.txt;Soutra (physique);324
 Wari.txt;Wari (physique);324
-Digital_21h.txt;Digital 21h (digital);1738
-Digital_22h.txt;Digital 22h (digital);552
-Digital_23h.txt;Digital 23h (digital);1686
+Digital_21h.txt;Digital 21h (digital);1739
+Digital_22h.txt;Digital 22h (digital);553
+Digital_23h.txt;Digital 23h (digital);1687
 Digital_7h.txt;Digital 7h (digital);2
-Digital_Reveil_7h.txt;Digital Reveil 7h (digital);1686
+Digital_Reveil_7h.txt;Digital Reveil 7h (digital);1687
 Digital_Reveil_8h.txt;Digital Reveil 8h (digital);504
 Nuit_Etoilee.txt;Nuit Etoilee (digital);22
 Special_Weekend_1h.txt;Special Weekend 1h (digital);466
